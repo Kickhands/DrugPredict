@@ -10,6 +10,15 @@ Given a patient's diagnoses, length of stay, patient type and referral code, the
 | --- | --- |
 | [`drug_prediction.ipynb`](drug_prediction.ipynb) | Predicts drug categories and representative drugs from ICD codes |
 
+## Project structure
+
+```
+DrugPredict/
+├── drug_prediction.ipynb   # data cleaning, training and inference
+├── requirements.txt        # Python dependencies
+└── artifacts/              # created when the notebook runs (models + mappings)
+```
+
 ## Dataset
 
 [`abyansetya/icdcode-dataset`](https://www.kaggle.com/datasets/abyansetya/icdcode-dataset) on Kaggle, file `icd_klasif_tiplesekunder.csv` (semicolon-separated, ~441k rows). The notebook downloads it automatically with `kagglehub`.
